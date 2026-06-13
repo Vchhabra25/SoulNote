@@ -78,7 +78,7 @@ const About: React.FC<AboutProps> = ({ onNavigateHome }) => {
             {/* Mission Section */}
             <div className="text-center mb-16">
               <img 
-                src="mission2.png" 
+                src="/mission2.png"
                 alt="Our mission" 
                 className="w-32 h-32 rounded-full mx-auto mb-8 object-cover shadow-lg"
               />

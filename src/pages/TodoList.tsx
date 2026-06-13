@@ -150,7 +150,7 @@ const TodoList: React.FC<TodoListProps> = ({ onNavigateHome }) => {
 
           <div className="text-center mb-8">
             <img 
-              src="to do.png" 
+              src="/to do.png" 
               alt="Task management" 
               className="w-20 h-20 rounded-full mx-auto mb-4 object-cover shadow-md"
             />

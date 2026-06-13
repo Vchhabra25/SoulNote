@@ -343,7 +343,7 @@ const findMusic = () => {
 
           <div className="text-center mb-8">
             <img 
-              src="test.png" 
+              src="/test.png" 
               alt="Mental health assessment" 
               className="w-20 h-20 rounded-full mx-auto mb-4 object-cover shadow-md"
             />

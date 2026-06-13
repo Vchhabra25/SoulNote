@@ -137,7 +137,7 @@ const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <img 
-              src="story.jpg" 
+              src="/story.jpg" 
               alt="Mental health tools" 
               className="w-24 h-24 rounded-full mx-auto mb-6 object-cover shadow-md"
             />
@@ -192,7 +192,7 @@ const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-slate-100 to-indigo-100">
         <div className="max-w-4xl mx-auto text-center">
           <img 
-            src="daily inspo.png" 
+            src="/daily inspo.png" 
             alt="Daily inspiration" 
             className="w-20 h-20 rounded-full mx-auto mb-6 object-cover shadow-md"
           />

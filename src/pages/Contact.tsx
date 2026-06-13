@@ -87,7 +87,7 @@ const Contact: React.FC<ContactProps> = ({ onNavigateHome }) => {
           <div className="p-8">
             <div className="text-center mb-12">
               <img 
-                src="touch.png" 
+                src="/touch.png" 
                 alt="Contact us" 
                 className="w-24 h-24 rounded-full mx-auto mb-6 object-cover shadow-md"
               />

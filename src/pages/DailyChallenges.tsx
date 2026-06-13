@@ -127,7 +127,7 @@ const DailyChallenges: React.FC<DailyChallengesProps> = ({ onNavigateHome }) => 
 
           <div className="text-center mb-8">
             <img 
-              src="challenge.png" 
+              src="/challenge.png" 
               alt="Daily challenges" 
               className="w-20 h-20 rounded-full mx-auto mb-4 object-cover shadow-md"
             />

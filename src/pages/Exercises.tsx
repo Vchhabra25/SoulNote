@@ -226,7 +226,7 @@ const Exercises: React.FC<ExercisesProps> = ({ onNavigateHome }) => {
             <div>
               <div className="text-center mb-12">
                 <img 
-                  src="breathing.png" 
+                  src="/breathing.png" 
                   alt="Mindfulness exercises" 
                   className="w-24 h-24 rounded-full mx-auto mb-6 object-cover shadow-md"
                 />
